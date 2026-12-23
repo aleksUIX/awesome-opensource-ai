@@ -108,6 +108,7 @@ Smaller, more niche, or in-transition projects that still deserve a link.
 - **[TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)**: NVIDIA's enterprise inference optimization library.
 - **[Falcon-H1](https://github.com/tiiuae/Falcon-H1)**: TII's hybrid SSM and attention model family.
 - **[Granite](https://github.com/ibm-granite/granite-4.0-language-models)**: IBM's enterprise-oriented open model family.
+- **[awesome-kimi-k3.2-flash](https://github.com/dore202eth/awesome-kimi-k3.2-flash)**: Curated list of projects, reviews, benchmarks, pricing and open-weights tracking for Moonshot AI's Kimi K3.2 Flash.
 
 ## Contributing
 
