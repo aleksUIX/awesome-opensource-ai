@@ -74,6 +74,7 @@ Open source AI moves fast. This list tracks the projects that actually matter ri
 - **[vLLM](https://github.com/vllm-project/vllm)** ![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=flat-square&label=%20): High-throughput, memory-efficient production serving engine built around PagedAttention.
 - **[LocalAI](https://github.com/mudler/LocalAI)** ![GitHub stars](https://img.shields.io/github/stars/mudler/LocalAI?style=flat-square&label=%20): Self-hosted, OpenAI-API-compatible engine for LLMs, vision, voice, image, and video, no GPU required.
 - **[SGLang](https://github.com/sgl-project/sglang)** ![GitHub stars](https://img.shields.io/github/stars/sgl-project/sglang?style=flat-square&label=%20): Fast-growing high-performance serving framework for LLMs and multimodal models.
+- **[jebadiah-decide](https://github.com/getainode/jebadiah/tree/main/clients/python)** ![GitHub stars](https://img.shields.io/github/stars/getainode/jebadiah?style=flat-square&label=%20): Python client and local API for scoring typed choices with Jebadiah models on existing inference runtimes.
 
 ## Fine-Tuning and Training
 
